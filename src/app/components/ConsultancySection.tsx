@@ -1,5 +1,6 @@
 import React from 'react';
-import { ArrowUpRight, Target, TrendingUp, Users, ArrowRight } from 'lucide-react';
+import { Target, TrendingUp, Users, ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const services = [
   {
@@ -35,9 +36,9 @@ export function ConsultancySection() {
           <p className="font-medium text-lg text-slate-700 mb-8">
             Para micro e pequenos empreendedores que precisam de apoio para construir resultados sérios e prosperar.
           </p>
-          <a href="#" className="inline-flex items-center gap-2 font-bold text-sm uppercase bg-black text-white px-6 py-3 hover:bg-purple-900 transition-colors">
+          <Link to="/ideias-negocios" className="inline-flex items-center gap-2 font-bold text-sm uppercase bg-black text-white px-6 py-3 hover:bg-purple-900 transition-colors">
             Ver Detalhes dos Serviços <ArrowRight size={16} />
-          </a>
+          </Link>
         </div>
 
         {/* Grid Blocks */}
@@ -66,9 +67,9 @@ export function ConsultancySection() {
              <div className="relative z-10">
                <h3 className="font-display font-bold text-3xl uppercase mb-4">Workshops & Mentoria</h3>
                <p className="text-slate-300 mb-6 text-sm">Imersões práticas para desbloquear o próximo nível.</p>
-               <button className="border-b border-white hover:border-lime-400 hover:text-lime-400 transition-colors pb-1 text-sm uppercase font-bold tracking-wider">
+               <Link to="/ideias-negocios" className="border-b border-white hover:border-lime-400 hover:text-lime-400 transition-colors pb-1 text-sm uppercase font-bold tracking-wider">
                   Saiba Mais
-               </button>
+               </Link>
              </div>
           </div>
         </div>

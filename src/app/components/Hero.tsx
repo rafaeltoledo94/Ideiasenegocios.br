@@ -1,11 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { ArrowDown, ArrowRight } from 'lucide-react';
-import { Marquee } from './ui/Marquee';
+import { Link } from 'react-router-dom';
 
 const heroImages = [
   {
-    src: "https://images.unsplash.com/photo-1758519288969-4806f015852d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBidXNpbmVzcyUyMGNvbnN1bHRpbmclMjB0ZWFtJTIwbWVldGluZyUyMG9mZmljZXxlbnwxfHx8fDE3NzAwMzAwNzB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    src: "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2340&auto=format&fit=crop",
     label: "Consultoria"
   },
   {
@@ -44,8 +43,8 @@ export function Hero() {
               Ecossistema de Negócios
             </h2>
             
-            <h1 className="font-display font-bold text-2xl md:text-4xl lg:text-5xl leading-tight tracking-tighter uppercase mb-8">
-              Do <span className="text-transparent text-stroke hover:text-purple-600 transition-colors duration-500">Caos</span> <br/>
+            <h1 className="font-display font-bold text-5xl md:text-6xl lg:text-7xl leading-tight tracking-tighter uppercase mb-8">
+              Do <span className="text-purple-600">Caos</span> <br/>
               À <span className="bg-lime-400 px-2 text-black">Ordem</span>
             </h1>
 
@@ -55,12 +54,12 @@ export function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <a href="#consultoria" className="px-8 py-4 bg-white text-black font-bold uppercase tracking-wider border-2 border-black hover:bg-black hover:text-white transition-colors text-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]">
+              <Link to="/ideias-negocios" className="px-8 py-4 bg-white text-black font-bold uppercase tracking-wider border-2 border-black hover:bg-black hover:text-white transition-colors text-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]">
                 Para Empresas
-              </a>
-              <a href="#nextlab" className="px-8 py-4 bg-purple-900 text-lime-400 font-bold uppercase tracking-wider border-2 border-purple-900 hover:bg-lime-400 hover:text-purple-900 transition-colors text-center shadow-[4px_4px_0px_0px_rgba(163,230,53,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]">
-                Para Escolas
-              </a>
+              </Link>
+              <Link to="/nextlab" className="px-8 py-4 bg-purple-900 text-lime-400 font-bold uppercase tracking-wider border-2 border-purple-900 hover:bg-lime-400 hover:text-purple-900 transition-colors text-center shadow-[4px_4px_0px_0px_rgba(163,230,53,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]">
+                Para Jovens
+              </Link>
             </div>
           </motion.div>
         </div>

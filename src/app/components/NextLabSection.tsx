@@ -2,6 +2,7 @@ import React from 'react';
 import { Marquee } from './ui/Marquee';
 import { motion } from 'motion/react';
 import { CheckSquare, ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export function NextLabSection() {
   return (
@@ -52,12 +53,12 @@ export function NextLabSection() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <button className="bg-lime-400 text-black font-bold uppercase px-8 py-4 text-lg hover:bg-white transition-colors shadow-[4px_4px_0px_0px_rgba(255,255,255,1)] hover:shadow-[2px_2px_0px_0px_rgba(255,255,255,1)] hover:translate-x-[2px] hover:translate-y-[2px]">
+              <Link to="/nextlab" className="bg-lime-400 text-black font-bold uppercase px-8 py-4 text-lg hover:bg-white transition-colors shadow-[4px_4px_0px_0px_rgba(255,255,255,1)] hover:shadow-[2px_2px_0px_0px_rgba(255,255,255,1)] hover:translate-x-[2px] hover:translate-y-[2px] text-center">
                 Seja uma Escola Parceira
-              </button>
-              <button className="bg-transparent border-2 border-lime-400 text-lime-400 font-bold uppercase px-8 py-4 text-lg hover:bg-lime-400 hover:text-black transition-colors flex items-center gap-2">
+              </Link>
+              <Link to="/nextlab" className="bg-transparent border-2 border-lime-400 text-lime-400 font-bold uppercase px-8 py-4 text-lg hover:bg-lime-400 hover:text-black transition-colors flex items-center justify-center gap-2">
                 Ver Grade Completa <ArrowRight size={20} />
-              </button>
+              </Link>
             </div>
           </div>
 

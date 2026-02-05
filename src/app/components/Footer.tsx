@@ -25,6 +25,10 @@ export function Footer() {
                 <label className="font-bold uppercase text-sm text-gray-400">Email</label>
                 <input type="email" className="w-full bg-transparent border-b-2 border-white/30 py-3 text-white focus:border-lime-400 focus:outline-none transition-colors text-xl font-medium placeholder:text-white/10" placeholder="seu@email.com" />
               </div>
+              <div className="space-y-2">
+                <label className="font-bold uppercase text-sm text-gray-400">Telefone</label>
+                <input type="tel" className="w-full bg-transparent border-b-2 border-white/30 py-3 text-white focus:border-lime-400 focus:outline-none transition-colors text-xl font-medium placeholder:text-white/10" placeholder="(XX) 99999-9999" />
+              </div>
             </div>
             <div className="space-y-2">
               <label className="font-bold uppercase text-sm text-gray-400">Mensagem</label>
